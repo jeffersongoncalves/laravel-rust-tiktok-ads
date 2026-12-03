@@ -2,6 +2,10 @@
 
 # Laravel Rust TikTok Ads
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-tiktok-ads?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-tiktok-ads/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-tiktok-ads/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-tiktok-ads/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-tiktok-ads?style=flat-square)](LICENSE.md)
+
 TikTok Marketing API client for [Laravel for Rust](https://laravel.com/rust). It covers:
 
 - advertiser info;
