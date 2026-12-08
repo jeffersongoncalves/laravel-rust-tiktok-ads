@@ -1,5 +1,5 @@
 [package]
-name = "laravel-rust-tiktok-ads"
+name = "jeffersongoncalves-laravel-rust-tiktok-ads"
 version = "0.2.0"
 edition = "2024"
 rust-version = "1.99"
@@ -7,6 +7,9 @@ description = "TikTok Marketing API client for Laravel for Rust: advertisers, ca
 license = "MIT"
 repository = "https://github.com/jeffersongoncalves/laravel-rust-tiktok-ads"
 keywords = ["laravel", "tiktok", "tiktok-ads", "advertising", "api-client"]
+
+[lib]
+name = "laravel_rust_tiktok_ads"
 
 [dependencies]
 laravel-rust = { version = "0.2.0", default-features = false }
