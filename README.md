@@ -24,7 +24,7 @@ Rust port of [jeffersongoncalves/laravel-tiktok-ads](https://github.com/jefferso
 
 ```toml
 [dependencies]
-laravel-rust-tiktok-ads = { git = "https://github.com/jeffersongoncalves/laravel-rust-tiktok-ads" }
+laravel-rust-tiktok-ads = "0.2"
 ```
 
 ```rust
